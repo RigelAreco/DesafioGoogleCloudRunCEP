@@ -25,7 +25,7 @@ Este projeto é uma API em Go que, ao receber um CEP brasileiro válido, retorna
 1.  **Clone o repositório:**
     ```sh
     git clone <URL_DO_SEU_REPOSITORIO>
-    cd desafio-cloud-run
+    cd DesafioGoogleCloudRunCEP
     ```
 
 2.  **Crie um arquivo de ambiente:**
